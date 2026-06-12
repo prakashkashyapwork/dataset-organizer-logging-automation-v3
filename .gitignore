@@ -1,1 +1,5 @@
 
+organized_files/
+input_files/
+logs/log.csv
+__pycache__/
